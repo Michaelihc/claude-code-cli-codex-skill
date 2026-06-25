@@ -1,0 +1,4 @@
+.claude-code-cli-sessions.json
+__pycache__/
+*.pyc
+.DS_Store

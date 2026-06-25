@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code CLI"
+  short_description: "Delegate safely to Claude Code CLI"
+  default_prompt: "Use $claude-code-cli to delegate a Claude Code CLI task with JSON output, budget limits, and resumable session handling."
